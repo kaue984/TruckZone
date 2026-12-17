@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0b">
+  <meta name="description" content="TruckZone: explore marcas, modelos e o universo dos caminhões.">
+  <title>TruckZone — Sua paixão por caminhões</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#" aria-label="TruckZone início">TRUCK<span>ZONE</span></a>
+    <button class="button button-outline" id="navLogin" type="button">Entrar <span aria-hidden="true">↗</span></button>
+  </header>
+
+  <main>
+    <section class="view home-view" id="homeView">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">POTÊNCIA • ESTRADA • PAIXÃO</p>
+          <h1>O mundo dos caminhões.<br><span>Do seu jeito.</span></h1>
+          <p class="lead">Um espaço para quem vive a estrada. Explore grandes fabricantes, descubra histórias e encontre sua próxima paixão sobre rodas.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" id="heroRegister" type="button">Criar minha conta <span aria-hidden="true">↗</span></button>
+            <button class="button button-quiet" id="heroLogin" type="button">Já tenho uma conta</button>
+          </div>
+          <div class="hero-note"><span class="status-dot"></span> Sua garagem de caminhões começa aqui</div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Ilustração de um caminhão cruzando a estrada"></div>
+        <div class="hero-index">TZ / 01</div>
+      </div>
+      <section class="brands-preview">
+        <div class="section-heading">
+          <div><p class="eyebrow">FABRICANTES</p><h2>Ícones da estrada</h2></div>
+          <span class="heading-mark">01 — 04</span>
+        </div>
+        <div class="brand-strip" aria-label="Fabricantes em destaque">
+          <span>VOLVO</span><span>SCANIA</span><span>DAF</span><span>MERCEDES-BENZ</span>
+        </div>
+      </section>
+    </section>
+
+    <section class="view auth-view hidden" id="authView" aria-labelledby="authTitle">
+      <div class="auth-visual">
+        <a class="wordmark" href="#" aria-label="TruckZone início">TRUCK<span>ZONE</span></a>
+        <div class="auth-visual-copy"><p class="eyebrow">A ESTRADA É SUA</p><h2>Uma paixão.<br><span>Mil caminhos.</span></h2></div>
+        <div class="auth-visual-foot">TRUCKZONE / COMUNIDADE</div>
+      </div>
+      <div class="auth-panel">
+        <button class="back-link" id="backHome" type="button">← <span>Voltar ao início</span></button>
+        <div class="auth-form-wrap">
+          <p class="eyebrow" id="authKicker">BEM-VINDO DE VOLTA</p>
+          <h1 id="authTitle">ENTRE NA<br>SUA CONTA.</h1>
+          <p class="form-description" id="authDescription">A estrada está esperando por você.</p>
+          <form id="authForm">
+            <label class="field name-field hidden" for="name">Seu nome
+              <input id="name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Como podemos chamar você?">
+            </label>
+            <label class="field" for="email">E-mail
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="voce@email.com" required>
+            </label>
+            <label class="field" for="password">Senha
+              <input id="password" name="password" type="password" autocomplete="current-password" minlength="8" maxlength="72" placeholder="Pelo menos 8 caracteres" required>
+            </label>
+            <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+            <button class="button button-primary submit-button" id="submitAuth" type="submit">ENTRAR <span aria-hidden="true">↗</span></button>
+          </form>
+          <p class="switch-copy" id="switchText">Ainda não tem conta? <button id="switchAuth" type="button">Cadastre-se</button></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="view garage-view hidden" id="garageView" aria-labelledby="garageTitle">
+      <div class="garage-top">
+        <a class="wordmark" href="#" aria-label="TruckZone início">TRUCK<span>ZONE</span></a>
+        <button class="button button-outline" id="logout" type="button">Sair <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="garage-content">
+        <p class="eyebrow">SUA GARAGEM DIGITAL / 01</p>
+        <h1 id="garageTitle">Escolha uma<br><span>fabricante.</span></h1>
+        <p class="lead" id="welcomeText">Olá! Escolha uma fabricante para começar a explorar.</p>
+        <div class="brand-grid">
+          <button class="brand-card" data-brand="Volvo" type="button"><span class="brand-number">01</span><span class="brand-name">VOLVO</span><span class="brand-caption">Tecnologia e segurança</span><span class="brand-arrow" aria-hidden="true">↗</span></button>
+          <button class="brand-card" data-brand="Scania" type="button"><span class="brand-number">02</span><span class="brand-name">SCANIA</span><span class="brand-caption">Tradição e potência</span><span class="brand-arrow" aria-hidden="true">↗</span></button>
+          <button class="brand-card" data-brand="Mercedes-Benz" type="button"><span class="brand-number">03</span><span class="brand-name">MERCEDES-BENZ</span><span class="brand-caption">Conforto e inovação</span><span class="brand-arrow" aria-hidden="true">↗</span></button>
+          <button class="brand-card" data-brand="DAF" type="button"><span class="brand-number">04</span><span class="brand-name">DAF</span><span class="brand-caption">Eficiência na estrada</span><span class="brand-arrow" aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="view detail-view hidden" id="detailView" aria-labelledby="detailTitle">
+      <div class="detail-top">
+        <a class="wordmark" href="#" aria-label="TruckZone início">TRUCK<span>ZONE</span></a>
+        <button class="back-link" id="backGarage" type="button">← <span>Voltar à garagem</span></button>
+      </div>
+      <div class="detail-layout">
+        <div class="detail-copy">
+          <p class="eyebrow">FABRICANTE EM DESTAQUE</p>
+          <h1 id="detailTitle">VOLVO</h1>
+          <p class="lead" id="detailCopy"></p>
+          <span class="detail-coordinates">TRUCKZONE / MARCAS</span>
+        </div>
+        <div class="detail-image" id="detailImage" role="img" aria-label="Caminhão da fabricante selecionada"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>TRUCKZONE</span><span>FEITA PARA QUEM VIVE A ESTRADA.</span></footer>
+</body>
+</html>

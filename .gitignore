@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+!.env.example
+truckzone.db
+truckzone.db-shm
+truckzone.db-wal
